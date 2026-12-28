@@ -1,0 +1,162 @@
+{
+ "as_of": "2026-12-27",
+ "central_catalogue": "https://unclehowell.github.io/cedwyn-catalogue/mirror/mirror.json",
+ "gauges": [
+  {
+   "id": "catalogue",
+   "label": "records catalogued",
+   "owner_room": "/docs/",
+   "source": "central catalogue count held 27 Dec 2026",
+   "value": 2668
+  },
+  {
+   "id": "emails",
+   "label": "case emails · 966 threads",
+   "owner_room": "/dartboard/",
+   "source": "case-email denominator 26 Jul 2025–25 Dec 2026, held 27 Dec 2026",
+   "value": 1805
+  },
+  {
+   "id": "preservation",
+   "label": "full preservation holds · 2 partial",
+   "owner_room": "/preservation/",
+   "source": "preservation register position held 27 Dec 2026; 44 sent, 0 full, 2 partial",
+   "value": 0
+  },
+  {
+   "id": "tour",
+   "label": "stops on the Wales 3D tour",
+   "owner_room": "/wales-3d/",
+   "source": "Wales 3D v0.47.0 live stop count, 27 Dec 2026",
+   "value": 237
+  },
+  {
+   "id": "missing",
+   "label": "missing instruments that would settle title",
+   "owner_room": "/theories/",
+   "source": "Missing Instruments board, eight GAP entries, held 27 Dec 2026",
+   "value": 8
+  }
+ ],
+ "note": "Single hand-maintained source for this webapp. slice.json is generated from this file by build_slice.py; never edit slice.json by hand. Aggregates point back to the central catalogue and the owning room; no catalogue record is copied here. Sub-goal set 28 Dec 2026: identify all fraud, concealment and government involvement; finding_status entries keep happened/court-decided/suspected/unproved separate and update as findings change.",
+ "open_questions": [
+  {
+   "id": "inst1877",
+   "status": "not held",
+   "title": "The c.1877 instrument"
+  },
+  {
+   "id": "plan1916",
+   "status": "not held",
+   "title": "The 1916 plan"
+  },
+  {
+   "id": "receipt1928",
+   "status": "not held",
+   "title": "Mary's 1928 receipt"
+  },
+  {
+   "id": "registry",
+   "status": "unresolved",
+   "title": "59 or 71 rooms?"
+  }
+ ],
+ "rooms": [
+  {
+   "path": "/wales-3d/",
+   "title": "Wales 3D tour"
+  },
+  {
+   "mirror": "https://unclehowell.github.io/cedwyn-catalogue/",
+   "path": "/docs/",
+   "title": "Evidence catalogue"
+  },
+  {
+   "mirror": "https://unclehowell.github.io/cedwyn-maps/public/#dashboard",
+   "path": "/maps/",
+   "title": "Map Room"
+  },
+  {
+   "path": "/preservation/",
+   "title": "Preservation register"
+  },
+  {
+   "path": "/dartboard/",
+   "title": "Disclosure Dartboard"
+  },
+  {
+   "path": "/theories/",
+   "title": "Theories"
+  },
+  {
+   "path": "/estate-office/",
+   "title": "Estate Office"
+  },
+  {
+   "path": "/ebooks/",
+   "title": "E-book shelf"
+  },
+  {
+   "path": "/blog/",
+   "title": "Blog"
+  },
+  {
+   "path": "/familytree/",
+   "title": "Family tree"
+  },
+  {
+   "path": "/directory/",
+   "title": "Cedwyn Directory"
+  },
+  {
+   "path": "/",
+   "title": "Homepage"
+  }
+ ],
+ "title": "Cedwyn Estate hub",
+ "tracks": [
+  {
+   "id": "freeholder",
+   "status": "chain incomplete",
+   "title": "Freeholder chain"
+  },
+  {
+   "id": "lordship",
+   "status": "1793 proved",
+   "title": "Lordship of the manor"
+  },
+  {
+   "id": "virtual",
+   "status": "working theory",
+   "title": "Virtual freehold / tenancy"
+  },
+  {
+   "id": "occupancy",
+   "status": "proved in outline",
+   "title": "Occupancy"
+  }
+ ],
+ "webapp": "estate",
+ "finding_status": [
+  {
+   "id": "fraud",
+   "title": "Fraud",
+   "status": "suspected, not proved"
+  },
+  {
+   "id": "concealment",
+   "title": "Concealment",
+   "status": "suspected, not proved"
+  },
+  {
+   "id": "government",
+   "title": "Government involvement",
+   "status": "not proved"
+  },
+  {
+   "id": "setaside",
+   "title": "Set-aside threshold",
+   "status": "not met; no filing"
+  }
+ ]
+}

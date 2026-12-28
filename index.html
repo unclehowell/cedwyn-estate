@@ -3,12 +3,184 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Redirecting to Cedwyn Estate</title>
-<link rel="canonical" href="https://bucklerfamily.estate/">
-<meta http-equiv="refresh" content="0;url=https://bucklerfamily.estate/">
-<script>location.replace("https://bucklerfamily.estate/"+location.search+location.hash);</script>
+<title>Cedwyn Estate · Great House Farm, Llandough</title>
+<meta name="description" content="The Cedwyn Estate hub: what is held, what is still missing, and the way into every room of the reconstruction of Great House Farm, Llandough.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101812'/%3E%3Cpath d='M14 44 L32 18 L50 44 Z' fill='none' stroke='%23d8b45a' stroke-width='4'/%3E%3Crect x='27' y='36' width='10' height='12' fill='%23d8b45a'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#101812;--panel:#1a241c;--panel2:#222f24;--ink:#f2efe4;--muted:#c9c4ae;--line:#3a4a3c;--accent:#d8b45a;--good:#7fc97f;--warn:#e0a458;--bad:#d97a6c;--info:#8fb8d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}
+header{padding:20px 18px 6px;max-width:1100px;margin:auto}
+h1{margin:0;font-size:clamp(26px,5vw,42px);letter-spacing:.02em}
+.sub{color:var(--muted);max-width:70ch;margin:8px 0 0}
+.asof{color:var(--muted);font-size:14px;margin:10px 0 0}
+main{max-width:1100px;margin:auto;padding:14px 18px 40px}
+.gauges{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.gauge,.tile{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:left;color:var(--ink);cursor:pointer;width:100%;font:inherit}
+.gauge:hover,.tile:hover{border-color:var(--accent)}
+.gauge:focus-visible,.tile:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.gauge .n{font-size:38px;font-weight:800;line-height:1}
+.gauge .q{color:var(--muted);margin-top:6px;font-size:14px}
+.bar{height:8px;background:#0b100c;border-radius:99px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.bar i.bad{background:var(--bad)}.bar i.warn{background:var(--warn)}.bar i.info{background:var(--info)}
+h2{margin:26px 0 10px;font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.tile h3{margin:0 0 6px;font-size:17px}
+.tile p{margin:0;color:var(--muted);font-size:14px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:1px 9px;font-size:12px;color:var(--muted);margin-bottom:8px}
+.tag.warn{color:var(--warn);border-color:var(--warn)}
+.tag.info{color:var(--info);border-color:var(--info)}
+.tag.bad{color:var(--bad);border-color:var(--bad)}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.room{display:block;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:13px 15px;text-decoration:none;color:var(--ink)}
+.room:hover{border-color:var(--accent)}
+.room b{display:block}
+.room span{color:var(--muted);font-size:13px}
+.notice{border-left:4px solid var(--accent);background:var(--panel2);padding:12px 16px;border-radius:0 12px 12px 0;margin:16px 0}
+footer{max-width:1100px;margin:auto;padding:0 18px 34px;color:var(--muted);font-size:14px}
+dialog{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:16px;max-width:min(640px,92vw);padding:22px}
+dialog::backdrop{background:rgba(0,0,0,.65)}
+dialog h3{margin-top:0}
+dialog dt{font-weight:700;margin-top:12px;color:var(--accent)}
+dialog dd{margin:4px 0 0}
+.close{float:right;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:6px 14px;cursor:pointer;font:inherit}
+</style>
 </head>
 <body>
-<p>This page has moved to <a href="https://bucklerfamily.estate/">Cedwyn Estate</a>.</p>
+<header>
+<h1>Cedwyn Estate</h1>
+<p class="sub">Great House Farm, Llandough — what happened, record by record. This hub shows what is held, what is still missing, and the way into every room. Learning exactly what happened comes first; nothing here is a finding of fraud or concealment.</p>
+<p class="asof">Position as at <span id="asof">27 December 2026</span>. Tap any gauge or tile for the detail behind it.</p>
+<div class="notice" id="mirror-banner" hidden><strong>Fallback copy.</strong> The main address, bucklerfamily.estate, is down or unreachable, so you are reading this webapp's mirror copy. Numbers are as at the date above; room links go to each room's mirror where one exists.</div>
+</header>
+<main>
+<section class="gauges" aria-label="Headline position">
+<button class="gauge" data-k="catalogue"><span class="n">2,668</span><div class="q">records catalogued</div><div class="bar"><i style="width:72%"></i></div></button>
+<button class="gauge" data-k="emails"><span class="n">1,805</span><div class="q">case emails · 966 threads</div><div class="bar"><i class="info" style="width:68%"></i></div></button>
+<button class="gauge" data-k="preservation"><span class="n">0</span><div class="q">full preservation holds · 2 partial</div><div class="bar"><i class="bad" style="width:4%"></i></div></button>
+<button class="gauge" data-k="tour"><span class="n">237</span><div class="q">stops on the Wales 3D tour</div><div class="bar"><i style="width:80%"></i></div></button>
+<button class="gauge" data-k="missing"><span class="n">8</span><div class="q">missing instruments that would settle title</div><div class="bar"><i class="warn" style="width:32%"></i></div></button>
+</section>
+
+<div class="notice"><strong>The honest position.</strong> Williams occupation of Great House over generations, Mary last, and the 1988 eviction are proved. When and by what instrument each right left the family is not yet proved — that is the question every room below is working on. Suspected is not proved, and this page says which is which.</div>
+
+<h2>Four tracks, one farm</h2>
+<section class="grid" aria-label="The four tracks">
+<button class="tile" data-k="freeholder"><span class="tag warn">Chain incomplete</span><h3>Freeholder chain</h3><p>Who owned the land itself, hand to hand.</p></button>
+<button class="tile" data-k="lordship"><span class="tag info">1793 proved</span><h3>Lordship of the manor</h3><p>Who held the manor of Llandough — a different thing from owning the farm.</p></button>
+<button class="tile" data-k="virtual"><span class="tag warn">Working theory</span><h3>Virtual freehold / tenancy</h3><p>The family's standing on the land they occupied and worked.</p></button>
+<button class="tile" data-k="occupancy"><span class="tag">Proved in outline</span><h3>Occupancy</h3><p>Who actually lived at Great House, generation by generation.</p></button>
+</section>
+
+<h2>Fraud, concealment, government involvement</h2>
+<p class="sub">Sub-goal set 28 December 2026: identify all of it, to the standard the evidence supports. Happened, court-decided, suspected and unproved stay separate, and no finding is made without primary evidence.</p>
+<section class="grid" aria-label="Identification status">
+<button class="tile" data-k="fraud"><span class="tag warn">Suspected, not proved</span><h3>Fraud</h3><p>No primary evidence held justifies alleging it against any named person or body.</p></button>
+<button class="tile" data-k="concealment"><span class="tag warn">Suspected, not proved</span><h3>Concealment</h3><p>Missing instruments are gaps to fill, not proof anything was hidden.</p></button>
+<button class="tile" data-k="government"><span class="tag warn">Not proved</span><h3>Government involvement</h3><p>Official acts are on the record; improper direction is not evidenced.</p></button>
+<button class="tile" data-k="setaside"><span class="tag bad">Threshold not met</span><h3>Set-aside test</h3><p>Deliberate dishonesty, materiality and new evidence — not all shown. No filing.</p></button>
+</section>
+
+<h2>What still has to be found</h2>
+<section class="grid" aria-label="Open questions">
+<button class="tile" data-k="inst1877"><span class="tag bad">Not held</span><h3>The c.1877 instrument</h3><p>No holder has produced the clause that moved the manor parcel.</p></button>
+<button class="tile" data-k="plan1916"><span class="tag bad">Not held</span><h3>The 1916 plan</h3><p>The plan that would show exactly which land was whose.</p></button>
+<button class="tile" data-k="receipt1928"><span class="tag warn">Not held</span><h3>Mary's 1928 receipt</h3><p>About ten acres were spoken of; Parcel A measures about 7.2–7.3.</p></button>
+<button class="tile" data-k="registry"><span class="tag warn">Unresolved</span><h3>59 or 71 rooms?</h3><p>Two counts of this site's own webapps disagree. Neither is assumed.</p></button>
+</section>
+
+<h2>The rooms</h2>
+<nav class="rooms" aria-label="Cedwyn Estate rooms">
+<a class="room" href="/wales-3d/"><b>Wales 3D tour</b><span>The story told year by year, 1667 onwards</span></a>
+<a class="room" data-mirror="https://unclehowell.github.io/cedwyn-catalogue/" href="/docs/"><b>Evidence catalogue</b><span>Every record, with its own page</span></a>
+<a class="room" data-mirror="https://unclehowell.github.io/cedwyn-maps/public/#dashboard" href="/maps/"><b>Map Room</b><span>Parcels, layers and the four chains as gauges</span></a>
+<a class="room" href="/preservation/"><b>Preservation register</b><span>Who has agreed to keep the records — and who has not</span></a>
+<a class="room" href="/dartboard/"><b>Disclosure Dartboard</b><span>Every request, chase, review and regulator step</span></a>
+<a class="room" href="/theories/"><b>Theories</b><span>Open explanations, labelled as theories</span></a>
+<a class="room" href="/estate-office/"><b>Estate Office</b><span>The business case and the Cedwyn Park vision</span></a>
+<a class="room" href="/ebooks/"><b>E-book shelf</b><span>Reports and grievances, version by version</span></a>
+<a class="room" href="/blog/"><b>Blog</b><span>The estate posting, speculation labelled</span></a>
+<a class="room" href="/familytree/"><b>Family tree</b><span>Williams and Buckler, generation by generation</span></a>
+<a class="room" href="/directory/"><b>Cedwyn Directory</b><span>People, offices and holders</span></a>
+<a class="room" href="/"><b>Homepage</b><span>Back to the front door</span></a>
+</nav>
+</main>
+<footer>
+<p>Cedwyn Estate hub · position as at 27 December 2026 · counts are the catalogue and register totals held that day; a count is not a finding. Detail behind every number is in the room it links to.</p>
+</footer>
+
+<dialog id="d" aria-labelledby="d-title">
+<button class="close" id="d-close" type="button">Close</button>
+<h3 id="d-title"></h3>
+<dl>
+<dt>What the records show</dt><dd id="d-shows"></dd>
+<dt>What is not proved</dt><dd id="d-not"></dd>
+<dt>Where to look</dt><dd id="d-where"></dd>
+</dl>
+</dialog>
+
+<script>
+var DETAIL={
+catalogue:{t:"2,668 records catalogued",s:"Every artefact found so far has its own catalogue record: description, transcript where held, significance and links to related records.",n:"Catalogued is not the same as proved. Nothing scores above low dependability until the original has been seen and its label checked against its contents.",w:"Evidence catalogue, /docs/"},
+emails:{t:"1,805 case emails, 966 threads",s:"Institutional messages from 26 July 2025 to 25 December 2026 are counted against that denominator; 568 are published as metadata only, bodies withheld for redaction review.",n:"Metadata-only publication is partial, and is said so plainly wherever it appears.",w:"Disclosure Dartboard, /dartboard/"},
+preservation:{t:"0 full holds, 2 partial",s:"44 preservation requests have been sent. Two partial holds exist; no holder has yet explicitly agreed to a full hold. Only explicit agreement counts as preserved.",n:"Sent is not agreed, and acknowledged is not preserved. The register of 54 custodians is stale and is being rebuilt.",w:"Preservation register, /preservation/"},
+tour:{t:"237 stops, Wales 3D",s:"The forensic retelling in chronological order, beginning in 1667, each stop coloured by which of the four tracks it belongs to, over nine real map photographs.",n:"Map alignment is an estimate, not a surveyed fit. A stop with no record held says so rather than staying silent.",w:"Wales 3D tour, /wales-3d/"},
+missing:{t:"8 missing instruments",s:"Eight named documents would settle how rights moved — among them the c.1877 clause, the 1916 plan and Mary's 1928 receipt.",n:"Until one is produced, no conclusion about fraud, concealment or government involvement is drawn from its absence.",w:"Theories, /theories/ — and the Missing Instruments board"},
+freeholder:{t:"Freeholder chain",s:"Bute acquired the lordship in 1793; an early-19th-century exchange may have carried freehold too, originals still to verify. Parcel B, the 1939 pink land, is 5.30 acres; Parcel A, Mary's red outline, about 7.2–7.3 acres estimated. The two overlap and are never added together.",n:"A proved, unbroken freehold chain into and out of the family is not held.",w:"Map Room, /maps/"},
+lordship:{t:"Lordship of the manor of Llandough",s:"The Bute purchase of the lordship in 1793 for £19,000 is record-proved (National Library of Wales, Bute D95/32-6).",n:"Lordship is not the farm's freehold, and buying the one does not prove buying the other.",w:"Evidence catalogue, /docs/"},
+virtual:{t:"Virtual freehold / tenancy",s:"The family occupied and worked Great House for generations and, on family testimony, treated about ten acres as theirs from 1928.",n:"Virtual freeholder is a working theory, not a finding. The 1928 receipt is not held, and a literal 1928 payment to Alfred is impossible — he died on 14 December 1927 — so the payment, if made, went elsewhere.",w:"Theories, /theories/"},
+occupancy:{t:"Occupancy",s:"Williams occupation over generations, Mary last, the 1974 proceedings adjourned part-heard and never finally heard, and the 1988 eviction are proved in outline. Possession is not ownership.",n:"Occupancy alone does not prove title, and title now registered to others does not by itself prove how it got there.",w:"Wales 3D tour, /wales-3d/"},
+inst1877:{t:"The c.1877 instrument",s:"No Thomas-to-Williams manor-parcel clause has been found, and no holder has produced a c.1877 instrument, clause or rent line.",n:"Absence so far is not proof it never existed; unread archive bundles are named in the catalogue.",w:"Evidence catalogue, /docs/"},
+plan1916:{t:"The 1916 plan",s:"A 1916 plan is referred to in later material and would show the parcels as then understood.",n:"The plan itself is not held, so no boundary is drawn from it here.",w:"Map Room, /maps/"},
+receipt1928:{t:"Mary's 1928 receipt",s:"Family testimony speaks of about ten acres. Parcel A measures about 7.2–7.3 acres, leaving roughly 2.7 acres unaccounted for unless the parcels overlap.",n:"Title to the full ten acres is unproved; the village-green register entry, map and ownership section are not held either.",w:"Map Room, /maps/"},
+fraud:{t:"Fraud — suspected, not proved",s:"The family position is that fraud is suspected and must be identified if it happened. On the material seen, there is no primary evidence justifying alleging fraud or dishonesty against any named person or body.",n:"Suspicion, however strongly felt, is not a finding. The settling records are the missing instruments and the handling files behind the refusals.",w:"Theories, /theories/ — and the evidence catalogue, /docs/"},
+concealment:{t:"Concealment — suspected, not proved",s:"Eight instruments that would settle title are missing, some files were destroyed under routine disposal that has not itself been evidenced, and whole-record refusals are challenged with redaction and severability instead.",n:"A missing record does not prove it was concealed. Each gap is chased to its holder with clarification, label-versus-contents and preservation requests.",w:"Preservation register, /preservation/"},
+government:{t:"Government involvement — not proved",s:"Councils, Cadw, the Welsh Government, the ICO and other bodies have acted on the record, including a vexatious declaration running to 8 June 2027 and complaints now in their proper channels.",n:"No primary evidence held shows improper government direction in the loss of Great House Farm. Uncooperative replies are recorded as what they are, not as proof of direction.",w:"Disclosure Dartboard, /dartboard/"},
+setaside:{t:"Set-aside threshold — not met",s:"Setting aside BP v Buckler 1987 or Buckler v United Kingdom 1989 needs deliberate dishonesty, materiality to the outcome, and fresh evidence that could not with reasonable diligence have been obtained at the time.",n:"That test is not met on current evidence, so nothing is filed. Learning exactly what happened comes first; filing waits until the threshold is demonstrably met and counsel advises.",w:"Theories, /theories/"},
+registry:{t:"59 or 71 rooms?",s:"This site's own registry counts disagree — 59 in one place, 71 in another — and the disagreement is recorded rather than papered over.",n:"Neither number is assumed correct until the registry is reconciled room by room.",w:"Homepage, /"}
+};
+var dlg=document.getElementById('d');
+document.querySelectorAll('[data-k]').forEach(function(el){
+  el.addEventListener('click',function(){
+    var d=DETAIL[el.getAttribute('data-k')]; if(!d) return;
+    document.getElementById('d-title').textContent=d.t;
+    document.getElementById('d-shows').textContent=d.s;
+    document.getElementById('d-not').textContent=d.n;
+    document.getElementById('d-where').textContent=d.w;
+    if(typeof dlg.showModal==='function'){dlg.showModal();}else{dlg.setAttribute('open','');}
+  });
+});
+document.getElementById('d-close').addEventListener('click',function(){dlg.close();});
+dlg.addEventListener('click',function(e){if(e.target===dlg){dlg.close();}});
+/* Federated slice: this webapp's own backend data, drawn from the central
+   catalogue. Cached on the visitor's device so the hub still reads true if
+   the centre is slow or down; the numbers baked into the page are the
+   last-resort fallback. */
+function applySlice(doc){
+  if(!doc||!doc.entries) return;
+  doc.entries.forEach(function(e){
+    if(e.kind!=='gauge') return;
+    var btn=document.querySelector('[data-k="'+e.id+'"] .n');
+    if(btn) btn.textContent=Number(e.value).toLocaleString('en-GB');
+  });
+  if(doc.as_of){
+    var d=new Date(doc.as_of+'T00:00:00');
+    document.getElementById('asof').textContent=d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  }
+}
+try{var cached=localStorage.getItem('cedwyn-estate-slice'); if(cached) applySlice(JSON.parse(cached));}catch(e){}
+fetch('slice.json').then(function(r){return r.ok?r.json():null;}).then(function(doc){
+  if(!doc) return;
+  applySlice(doc);
+  try{localStorage.setItem('cedwyn-estate-slice',JSON.stringify(doc));}catch(e){}
+}).catch(function(){});
+/* github.io fallback mirror: say so, and send room links to mirrors that exist. */
+if(/\.github\.io$/.test(location.hostname)){
+  document.getElementById('mirror-banner').hidden=false;
+  document.querySelectorAll('a.room[data-mirror]').forEach(function(a){a.href=a.getAttribute('data-mirror');});
+}
+</script>
 </body>
 </html>
