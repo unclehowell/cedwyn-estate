@@ -162,8 +162,14 @@ function applySlice(doc){
   if(!doc||!doc.entries) return;
   doc.entries.forEach(function(e){
     if(e.kind!=='gauge') return;
-    var btn=document.querySelector('[data-k="'+e.id+'"] .n');
-    if(btn) btn.textContent=Number(e.value).toLocaleString('en-GB');
+    var btn=document.querySelector('[data-k="'+e.id+'"]');
+    if(!btn) return;
+    var n=btn.querySelector('.n');
+    if(n) n.textContent=Number(e.value).toLocaleString('en-GB');
+    if(typeof e.bar==='number'){
+      var bar=btn.querySelector('.bar i');
+      if(bar) bar.style.width=Number(e.bar)+'%';
+    }
   });
   if(doc.as_of){
     var d=new Date(doc.as_of+'T00:00:00');
@@ -180,6 +186,11 @@ fetch('slice.json').then(function(r){return r.ok?r.json():null;}).then(function(
 if(/\.github\.io$/.test(location.hostname)){
   document.getElementById('mirror-banner').hidden=false;
   document.querySelectorAll('a.room[data-mirror]').forEach(function(a){a.href=a.getAttribute('data-mirror');});
+  var apex='https://bucklerfamily.estate';
+  document.querySelectorAll('a.room:not([data-mirror])').forEach(function(a){
+    var p=a.getAttribute('href');
+    if(p && p.charAt(0)==='/'){ a.href=apex+p; }
+  });
 }
 </script>
 </body>

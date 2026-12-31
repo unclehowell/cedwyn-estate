@@ -15,7 +15,7 @@ bucklerfamily.estate is down.
   back to the central catalogue (https://unclehowell.github.io/cedwyn-catalogue/mirror/mirror.json)
   and the owning room; no catalogue record is copied here.
 - `build_slice.py` — generates `slice.json` (this webapp's backend database)
-  from the source: 25 entries, each with id, kind, label/title, value/status,
+  from the source: 29 entries, each with id, kind, label/title, value/status,
   owner room, source and as-of date, plus a SHA-256 of the whole slice.
   Never edit `slice.json` by hand.
 - `index.html` loads `slice.json`, caches it on the visitor's device, and
