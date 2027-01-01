@@ -8,8 +8,9 @@ Cedwyn Estate hub webapp. Served at https://bucklerfamily.estate/estate/ with a 
 - `data/source.json` — single hand-maintained source, including each gauge's `value` and `bar` (0–100).
 - `build_slice.py` — generates `slice.json` from `data/source.json` and checks the page bar lock.
 - `slice.json` — generated backend slice. Do not edit by hand.
-- `.github/workflows/mirror.yml` — source guard and slice/bar-lock check.
+- `.github/workflows/mirror.yml` — source guard and slice/bar-lock check. Runs on pull requests and on pushes to `main` that change any of these files or the docs.
 - `FLYWHEEL.md` — this webapp's update cycle and fallback mirror rules.
+- `agent.md` — rigid agent SOP: release path, preview gate, rollback in a PR, guardrails.
 - `CHANGELOG.md` — version history.
 
 ## Build and check
