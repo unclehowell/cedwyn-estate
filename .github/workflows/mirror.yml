@@ -2,9 +2,25 @@ name: split-repo-source-guard
 'on':
   push:
     branches: [main]
-    paths: ['.github/workflows/mirror.yml']
+    paths:
+      - 'index.html'
+      - 'data/source.json'
+      - 'slice.json'
+      - 'build_slice.py'
+      - '.github/workflows/mirror.yml'
+      - 'README.md'
+      - 'CHANGELOG.md'
+      - 'agent.md'
   pull_request:
-    paths: ['index.html', 'data/source.json', 'slice.json', 'build_slice.py', '.github/workflows/mirror.yml']
+    paths:
+      - 'index.html'
+      - 'data/source.json'
+      - 'slice.json'
+      - 'build_slice.py'
+      - '.github/workflows/mirror.yml'
+      - 'README.md'
+      - 'CHANGELOG.md'
+      - 'agent.md'
   workflow_dispatch:
 permissions:
   contents: read
