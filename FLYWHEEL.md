@@ -33,7 +33,10 @@ bucklerfamily.estate is down.
    (/theories/). Check the registry count until 59-vs-71 is reconciled.
 2. If any number, track status or open question changed, update
    `data/source.json` only, with the new as-of date and source.
-3. Run `python3 build_slice.py`; confirm the entry count and hash changed.
+3. Run `python3 build_slice.py`; confirm the entry count and hash changed, and
+   that the gauge bar lock passes. The build fails if fallback numbers or
+   bar widths in `index.html` differ from the slice values. `python3
+   build_slice.py --check` verifies without writing.
 4. Publish `index.html` + `slice.json` + `data/source.json` + `build_slice.py`
    in the one approval bundle (never a separate prompt), to the apex route
    and the github.io mirror in the same batch so the mirror never lags.
