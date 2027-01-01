@@ -9,17 +9,19 @@
 
 ### Changed
 - FLYWHEEL.md: slice entry count corrected from 25 to 29.
-- README.md: file list, build step, bar-lock check and trigger paths added.
-- Added agent.md: rigid release SOP, preview gate, rollback in a PR and guardrails.
+- README.md: file list, build step, bar-lock check, trigger paths, preview route and watch channel added.
+- Added agent.md: rigid release SOP, watch MCP channel, preview route and rollback, guardrails, 59-vs-71 room evidence list and MU-636 recommendation.
 - Added CHANGELOG.md (0.1.0).
 
 ### Guardrails
 - `build_slice.py` validates every gauge `bar` (integer 0–100) and fails when the fallback numbers or bar widths in `index.html` differ from `slice.json`.
 - `build_slice.py --check` verifies the slice hash and the page bar lock without writing; `.github/workflows/mirror.yml` runs it on pull requests and on `main`.
-- Previews are not created or redeployed while a PR is pending. The preview route needs owner approval (issue #12).
+- Previews use Worker `cedwyn-estate-preview`: Pages is at the account project limit. A preview is a Worker version of the PR branch; rollback deletes that version (or the Worker). Verify externally before sharing a URL. Previews are not merges or deploys.
 - Trailing newlines added to edited files.
 
 ### Notes
 - Apex slice wayback wrapping is left unchanged; the apex router rewrites `central_catalogue` and two room mirror URLs on the way out. Recorded here for tracking only.
 - WebMCP tools are injected by the apex router (`/_cedwyn/agent-tools.js`) and are not changed here. The slice is read-only and keeps Parcel A and Parcel B distinct.
-- 59 vs 71 rooms stays an open question until the canonical source decides. MU-636 keeps one canonical issue (#8 or #9).
+- 59 vs 71 rooms stays an open owner question. The room-by-room evidence list is in `agent.md`; this change does not choose a canonical count. Evidence: `/webapps/index.json` v3.0.0 lists 71 rooms; `data/site-areas.json` has `parcel_total` 59, `area_count` 41 and `source_theme_count` 46.
+- MU-636: recommendation is #8 as canonical and #9 to close against it after owner approval. Neither issue is closed here.
+- Watch MCP is the primary channel. The watch seat token has not arrived; GitHub fallback is in use and the token is stated as missing.
