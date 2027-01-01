@@ -3,6 +3,8 @@ name: split-repo-source-guard
   push:
     branches: [main]
     paths: ['.github/workflows/mirror.yml']
+  pull_request:
+    paths: ['index.html', 'data/source.json', 'slice.json', 'build_slice.py', '.github/workflows/mirror.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,3 +25,10 @@ jobs:
           python3 -c 'import json,os; d=json.load(open("/tmp/split-repos.json")); xs=[x for x in d.get("apps",[]) if x.get("repo")==os.environ["EXPECTED_REPO"]]; assert len(xs)==1, "manifest entry missing or duplicated"; a=xs[0]; assert a.get("mode")=="split-repo" and a.get("deploy")=="repo", "manifest does not confirm dedicated-repo deployment"; print("Authoritative manifest confirms the dedicated repository as source of truth.")'
       - name: Confirm no legacy mirror is needed
         run: 'echo "No mirror: this app is deployed from its dedicated repository."'
+  verify-slice-lock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify slice hash and gauge bar lock
+        run: python3 build_slice.py --check
