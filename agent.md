@@ -24,10 +24,12 @@ This file is the standing SOP for every agent working on this repository. It is 
 
 ## Preview route (issue #12)
 
-The account is at its Cloudflare Pages project limit, so a new Pages project is not possible. Previews use the existing Worker **`cedwyn-estate-preview`** (created 1 Jan 2027, account `42a4a8d7bfb96321118ada213638d050`).
+The primary account is at its Cloudflare Pages project limit. Previews use Worker **`cedwyn-estate-preview`** in the separate `cedwyn-labs` Cloudflare account (moved 2 Jan 2027 after the initial primary-account preview was verified).
 
-- Main content: `https://cedwyn-estate-preview.righteous.workers.dev/`
-- Per-PR preview: a Worker version of the same script. Each version gets its own hostname: `https://<version-id-first-8>-cedwyn-estate-preview.righteous.workers.dev/`
+- Main content: `https://cedwyn-estate-preview.cedwyn-labs.workers.dev/`
+- PR #10 current version: `https://24595e85-cedwyn-estate-preview.cedwyn-labs.workers.dev/` (branch `fix/estate-hub-mirror-bars-docs`, commit `b1a248f1355177670177ff118ff481373ff2fed7`).
+- Per-PR preview: a Worker version of the same script. Each version gets its own hostname: `https://<version-id-first-8>-cedwyn-estate-preview.cedwyn-labs.workers.dev/`
+- Original primary-account preview Worker was removed after the new URL returned HTTP 200 and its headers/data slice were checked. The new Worker has no data bindings; it only serves read-only static files.
 - The preview serves the PR branch files, not the apex route. It proves the files render, not that the apex wiring is right.
 - Preview responses carry `x-cedwyn-preview` and `cache-control: no-store` so they are never mistaken for the live hub.
 - Verify externally before relaying a URL: HTTP 200, preview headers, expected title, slice values and (where possible) rendered page.
