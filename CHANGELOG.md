@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- PR #10 preview moved to the separate `cedwyn-labs` Cloudflare account on 2 Jan 2027. The version-specific preview is `https://24595e85-cedwyn-estate-preview.cedwyn-labs.workers.dev/`; HTTP 200 and exact branch/commit headers were verified. The former primary-account preview Worker was removed after verification. No apex route, DNS or production Worker was changed.
+
 ## 0.1.0 — 2027-01-01 (draft, not yet released)
 
 ### Fixed
@@ -16,7 +21,7 @@
 ### Guardrails
 - `build_slice.py` validates every gauge `bar` (integer 0–100) and fails when the fallback numbers or bar widths in `index.html` differ from `slice.json`.
 - `build_slice.py --check` verifies the slice hash and the page bar lock without writing; `.github/workflows/mirror.yml` runs it on pull requests and on `main`.
-- Previews use Worker `cedwyn-estate-preview`: Pages is at the account project limit. A preview is a Worker version of the PR branch; rollback deletes that version (or the Worker). Verify externally before sharing a URL. Previews are not merges or deploys.
+- Previews use Worker `cedwyn-estate-preview` in the separate `cedwyn-labs` Cloudflare account because the primary account has reached its Pages project limit. The stable host is `https://cedwyn-estate-preview.cedwyn-labs.workers.dev/`; each PR version has its own `cedwyn-labs.workers.dev` hostname. The primary-account preview Worker was removed after the secondary endpoint was verified on 2 Jan 2027. A preview is a Worker version of the PR branch; rollback deletes that version (or the Worker). Verify externally before sharing a URL. Previews are not merges or deploys.
 - Trailing newlines added to edited files.
 
 ### Notes
