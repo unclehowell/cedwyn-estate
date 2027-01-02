@@ -11,7 +11,8 @@
    "label": "records catalogued",
    "owner_room": "/docs/",
    "source": "central catalogue count held 27 Dec 2026",
-   "value": 2668
+   "value": 2668,
+   "bar": 72
   },
   {
    "kind": "gauge",
@@ -19,7 +20,8 @@
    "label": "case emails · 966 threads",
    "owner_room": "/dartboard/",
    "source": "case-email denominator 26 Jul 2025–25 Dec 2026, held 27 Dec 2026",
-   "value": 1805
+   "value": 1805,
+   "bar": 68
   },
   {
    "kind": "gauge",
@@ -27,7 +29,8 @@
    "label": "full preservation holds · 2 partial",
    "owner_room": "/preservation/",
    "source": "preservation register position held 27 Dec 2026; 44 sent, 0 full, 2 partial",
-   "value": 0
+   "value": 0,
+   "bar": 4
   },
   {
    "kind": "gauge",
@@ -35,7 +38,8 @@
    "label": "stops on the Wales 3D tour",
    "owner_room": "/wales-3d/",
    "source": "Wales 3D v0.47.0 live stop count, 27 Dec 2026",
-   "value": 237
+   "value": 237,
+   "bar": 80
   },
   {
    "kind": "gauge",
@@ -43,7 +47,8 @@
    "label": "missing instruments that would settle title",
    "owner_room": "/theories/",
    "source": "Missing Instruments board, eight GAP entries, held 27 Dec 2026",
-   "value": 8
+   "value": 8,
+   "bar": 32
   },
   {
    "kind": "track",
@@ -180,5 +185,5 @@
    "title": "Homepage"
   }
  ],
- "sha256": "cea7fc90378305f746e348e2aa1f660924a351f378730edbd38bbfe835138075"
+ "sha256": "0b864159d7e096af6e32fedbeba6970324af1a29a9526daf0a5a713bd9a827a8"
 }

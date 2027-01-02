@@ -15,7 +15,7 @@ bucklerfamily.estate is down.
   back to the central catalogue (https://unclehowell.github.io/cedwyn-catalogue/mirror/mirror.json)
   and the owning room; no catalogue record is copied here.
 - `build_slice.py` — generates `slice.json` (this webapp's backend database)
-  from the source: 25 entries, each with id, kind, label/title, value/status,
+  from the source: 29 entries, each with id, kind, label/title, value/status,
   owner room, source and as-of date, plus a SHA-256 of the whole slice.
   Never edit `slice.json` by hand.
 - `index.html` loads `slice.json`, caches it on the visitor's device, and
@@ -33,7 +33,10 @@ bucklerfamily.estate is down.
    (/theories/). Check the registry count until 59-vs-71 is reconciled.
 2. If any number, track status or open question changed, update
    `data/source.json` only, with the new as-of date and source.
-3. Run `python3 build_slice.py`; confirm the entry count and hash changed.
+3. Run `python3 build_slice.py`; confirm the entry count and hash changed, and
+   that the gauge bar lock passes. The build fails if fallback numbers or
+   bar widths in `index.html` differ from the slice values. `python3
+   build_slice.py --check` verifies without writing.
 4. Publish `index.html` + `slice.json` + `data/source.json` + `build_slice.py`
    in the one approval bundle (never a separate prompt), to the apex route
    and the github.io mirror in the same batch so the mirror never lags.
@@ -43,6 +46,10 @@ bucklerfamily.estate is down.
    links with mirrors (catalogue, Map Room) go to those mirrors from there.
 6. Lodge any change or failure as an issue in `unclehowell/cedwyn-estate`
    in the same batch. Chat-only is forgotten.
+
+## Cloudflare preview (PR #10)
+- Current PR version URL (2 Jan 2027): https://24595e85-cedwyn-estate-preview.cedwyn-labs.workers.dev/ — checked HTTP 200 with title `Cedwyn Estate · Great House Farm, Llandough`, `x-preview-source: repo fix/estate-hub-mirror-bars-docs` and the full source commit `b1a248f1355177670177ff118ff481373ff2fed7`. `/slice.json` returned HTTP 200 with JSON content type and the expected Estate 29-entry slice.
+- Stable preview host: https://cedwyn-estate-preview.cedwyn-labs.workers.dev/ in the separate `cedwyn-labs` Cloudflare account. The primary-account Worker was retired after the replacement was verified. Preview only; the apex `bfe-apex-router` and live `/estate/` route remain untouched.
 
 ## Fallback mirror
 - Mirror address: https://unclehowell.github.io/cedwyn-estate/ (GitHub Pages

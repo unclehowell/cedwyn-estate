@@ -7,35 +7,40 @@
    "label": "records catalogued",
    "owner_room": "/docs/",
    "source": "central catalogue count held 27 Dec 2026",
-   "value": 2668
+   "value": 2668,
+   "bar": 72
   },
   {
    "id": "emails",
    "label": "case emails · 966 threads",
    "owner_room": "/dartboard/",
    "source": "case-email denominator 26 Jul 2025–25 Dec 2026, held 27 Dec 2026",
-   "value": 1805
+   "value": 1805,
+   "bar": 68
   },
   {
    "id": "preservation",
    "label": "full preservation holds · 2 partial",
    "owner_room": "/preservation/",
    "source": "preservation register position held 27 Dec 2026; 44 sent, 0 full, 2 partial",
-   "value": 0
+   "value": 0,
+   "bar": 4
   },
   {
    "id": "tour",
    "label": "stops on the Wales 3D tour",
    "owner_room": "/wales-3d/",
    "source": "Wales 3D v0.47.0 live stop count, 27 Dec 2026",
-   "value": 237
+   "value": 237,
+   "bar": 80
   },
   {
    "id": "missing",
    "label": "missing instruments that would settle title",
    "owner_room": "/theories/",
    "source": "Missing Instruments board, eight GAP entries, held 27 Dec 2026",
-   "value": 8
+   "value": 8,
+   "bar": 32
   }
  ],
  "note": "Single hand-maintained source for this webapp. slice.json is generated from this file by build_slice.py; never edit slice.json by hand. Aggregates point back to the central catalogue and the owning room; no catalogue record is copied here. Sub-goal set 28 Dec 2026: identify all fraud, concealment and government involvement; finding_status entries keep happened/court-decided/suspected/unproved separate and update as findings change.",
