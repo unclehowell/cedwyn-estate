@@ -47,6 +47,10 @@ bucklerfamily.estate is down.
 6. Lodge any change or failure as an issue in `unclehowell/cedwyn-estate`
    in the same batch. Chat-only is forgotten.
 
+## Cloudflare preview (PR #10)
+- Current PR version URL (2 Jan 2027): https://24595e85-cedwyn-estate-preview.cedwyn-labs.workers.dev/ — checked HTTP 200 with title `Cedwyn Estate · Great House Farm, Llandough`, `x-preview-source: repo fix/estate-hub-mirror-bars-docs` and the full source commit `b1a248f1355177670177ff118ff481373ff2fed7`. `/slice.json` returned HTTP 200 with JSON content type and the expected Estate 29-entry slice.
+- Stable preview host: https://cedwyn-estate-preview.cedwyn-labs.workers.dev/ in the separate `cedwyn-labs` Cloudflare account. The primary-account Worker was retired after the replacement was verified. Preview only; the apex `bfe-apex-router` and live `/estate/` route remain untouched.
+
 ## Fallback mirror
 - Mirror address: https://unclehowell.github.io/cedwyn-estate/ (GitHub Pages
   from the same repository root that serves /estate/; enable in the bundle).
