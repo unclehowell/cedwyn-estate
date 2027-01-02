@@ -26,7 +26,10 @@ python3 build_slice.py --check
 
 ## Preview and channel
 
+Current PR #10 preview (2 Jan 2027): https://24595e85-cedwyn-estate-preview.cedwyn-labs.workers.dev/ — HTTP 200, title and source headers verified; branch `fix/estate-hub-mirror-bars-docs`, commit `b1a248f1355177670177ff118ff481373ff2fed7`. The stable preview host is https://cedwyn-estate-preview.cedwyn-labs.workers.dev/.
+
+
 - Primary channel: watch MCP at https://watch.bucklerfamily.estate/mcp (seat `seen-Freebuff-estate`), pair-by-pair with the paired Muse Estate. GitHub issues and comments are the fallback; hive is the second fallback.
 - `WATCH_SEAT_TOKEN` is delivered privately through hive/FAO. Never put it in a file, commit or chat. If it is missing, use the GitHub fallback and state that it is missing.
-- Cloudflare previews use the existing Worker `cedwyn-estate-preview`, not a new Pages project (the account is at its Pages project limit). A per-PR preview is a Worker version on the same script; its URL has the form `https://<version-id-first-8>-cedwyn-estate-preview.righteous.workers.dev/`.
+- Cloudflare previews use Worker `cedwyn-estate-preview` in the separate `cedwyn-labs` account namespace, not a new Pages project. Main content: `https://cedwyn-estate-preview.cedwyn-labs.workers.dev/`. Each PR version has its own host: `https://<version-id-first-8>-cedwyn-estate-preview.cedwyn-labs.workers.dev/`. The original primary-account preview Worker was retired on 2 Jan 2027 after the move was verified. This does not change the apex route.
 - Preview responses carry `x-cedwyn-preview` and `cache-control: no-store`. Verify externally before sharing any URL. Rollback is to delete the preview Worker version (or the Worker). Previews are not merges or deploys; the apex still belongs to `bfe-apex-router`.
